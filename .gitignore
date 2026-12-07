@@ -1,0 +1,6 @@
+# Raw NASA C-MAPSS files (~4 MB, re-download with ./download_data.sh)
+data/*.txt
+# MATLAB / Octave artefacts
+*.asv
+*.mat
+octave-workspace
