@@ -1,0 +1,15 @@
+Feature set (screen: GBT d3/150, kNN k=40, ridge l=100)    p      GBT      kNN    ridge
+old: 15-cycle mean+std+slope + cycle       43    12.71    16.57    19.87
+15-cycle mean + cycle                      15    12.44    13.05    19.89
+windows 5/15/30 mean+std+slope + cycle    127    12.86    16.67    19.37
+windows 5/15/30 mean only + cycle          43    12.64    13.85    19.34
+EWMA a=0.05 + cycle                        15    12.91    13.79    20.74
+EWMA a=0.10 + cycle                        15    12.29    12.86    19.99
+EWMA a=0.15 + cycle                        15    12.12    12.79    19.74
+EWMA a=0.20 + cycle                        15    12.18    12.86    19.63
+EWMA a=0.10 (no cycle count)               14    15.89    16.25    20.03
+EWMA 0.10 + EWMA 0.30 + cycle              29    12.26    13.27    19.63
+EWMA 0.10 + EWMA 0.03 + cycle              29    12.46    14.12    18.47
+EWMA 0.10 + 15-cycle std + cycle           29    12.60    16.88    20.08
+EWMA 0.10 + 30-cycle slope + cycle         29    12.45    13.02    19.88
+Selected: EWMA alpha = 0.15 (lowest GBT CV among the EWMA+cycle rows)

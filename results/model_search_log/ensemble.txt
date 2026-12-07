@@ -1,0 +1,6 @@
+kNN  CV RMSE 12.77
+GBT  CV RMSE 11.87
+MLP  CV RMSE 11.88
+KRR  CV RMSE 11.78
+Equal-weight average CV RMSE 11.59
+CV-weighted ensemble: weights kNN 0.00 GBT 0.40 MLP 0.25 KRR 0.35 -> CV RMSE 11.48

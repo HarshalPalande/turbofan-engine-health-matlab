@@ -1,0 +1,6 @@
+knn    config 10                     CV RMSE  13.52  (3 s)
+knn    config 20                     CV RMSE  12.98  (2 s)
+knn    config 40                     CV RMSE  12.79  (2 s)
+knn    config 80                     CV RMSE  12.77  (2 s)
+knn    config 120                    CV RMSE  12.83  (2 s)
+Selected knn: 80 (CV 12.77)

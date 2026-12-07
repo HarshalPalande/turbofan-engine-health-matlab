@@ -1,0 +1,6 @@
+gbt    config [3 300 0.05]           CV RMSE  11.98  (13 s)
+gbt    config [4 300 0.05]           CV RMSE  11.89  (17 s)
+gbt    config [3 400 0.1]            CV RMSE  12.00  (17 s)
+gbt    config [5 200 0.05]           CV RMSE  12.05  (14 s)
+gbt    config [2 300 0.1]            CV RMSE  12.26  (9 s)
+Selected gbt: [4 300 0.05] (CV 11.89)

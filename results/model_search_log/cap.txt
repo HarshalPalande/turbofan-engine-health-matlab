@@ -1,0 +1,8 @@
+Training-target cap (CV error always vs RUL capped at 125); models: GBT [4 300 0.05], KRR [0.1 3]
+cap 110: GBT 13.44  KRR 13.41
+cap 115: GBT 12.48  KRR 12.41
+cap 120: GBT 11.94  KRR 11.89
+cap 125: GBT 11.89  KRR 11.82
+cap 130: GBT 12.24  KRR 12.15
+cap 140: GBT 13.72  KRR 13.54
+Selected cap = 125 (lowest GBT+KRR sum)

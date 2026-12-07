@@ -1,0 +1,7 @@
+mlp    config [32 0.001]             CV RMSE  12.05  (3 s)
+mlp    config [32 0.003]             CV RMSE  12.07  (3 s)
+mlp    config [64 0.001]             CV RMSE  11.97  (6 s)
+mlp    config [64 0.003]             CV RMSE  12.15  (7 s)
+mlp    config [128 0.001]            CV RMSE  11.98  (10 s)
+mlp    config [128 0.003]            CV RMSE  12.18  (9 s)
+Selected mlp: [64 0.001] (CV 11.97)
